@@ -1,10 +1,10 @@
-<h1 align="center">Hi, I'm DangYudong0730</h1>
+<h1 align="center">Hi, I'm Yudong</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=600&amp;size=23&amp;pause=1600&amp;color=2681D5&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=52&amp;lines=ROS+2+Robotics;Embedded+Systems;Computer+Vision" width="560" alt="ROS 2 Robotics · Embedded Systems · Computer Vision">
 </p>
 
-<p align="center">我关注移动机器人的自主导航、嵌入式遥测和传统计算机视觉。</p>
+<p align="center">我擅长嵌入式开发和传统计算机视觉，linux和ROS2方向自主导航算法 </p>
 
 ## Tech Stack
 
