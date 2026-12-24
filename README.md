@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">我擅长嵌入式开发和传统计算机视觉，linux和ROS2方向自主导航算法 </p>
+<p align="center">硬件库:STM32F743,F407.F103HAL库   FPGA  树莓派4B/5 Rk3588香橙派/泰山派  NVIDIA orin NANO/NX/AGX  </p>
 
 ## Tech Stack
 
